@@ -102,7 +102,7 @@ def ask_outfile() -> str:
     return path
 
 
-def main(start_ea: int = None, out_path: str = None, include_root: bool = False):
+def main(start_ea: int = None, out_path: str = None, include_root: bool = True):
     """
     :param start_ea: адрес стартовой функции; если None — спросим у пользователя
     :param out_path: путь к выходному файлу; если None — спросим у пользователя
